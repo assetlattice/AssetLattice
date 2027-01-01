@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Documentation / 使用文档
+    url: https://assetlattice.app/docs/
+    about: Browse guides, keyboard shortcuts, and MCP/CLI documentation.
+  - name: License & Billing Support / 授权与订单支持
+    url: https://assetlattice.app/license/manage/
+    about: Recover your license key, transfer devices, or contact support@assetlattice.app.

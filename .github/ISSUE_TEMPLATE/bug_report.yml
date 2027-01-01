@@ -1,0 +1,43 @@
+name: Bug Report / 问题反馈
+description: Report a bug or unexpected behavior in AssetLattice
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System / 操作系统
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows (x64)
+        - Linux (AppImage / deb)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AssetLattice Version / 软件版本号
+      placeholder: e.g. 1.1.57
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description / 问题描述
+      description: Clearly describe what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce / 复现步骤
+      placeholder: |
+        1. Open workspace...
+        2. Click on...
+        3. See error...
+  - type: textarea
+    id: context
+    attributes:
+      label: Screenshots or Logs / 截图或补充信息
+      description: Attach screenshots, sample file format info (e.g., FBX/PSD/NAS SMB), or error messages if applicable.
